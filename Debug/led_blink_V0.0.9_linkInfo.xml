@@ -2,12 +2,12 @@
 <link_info>
    <banner>TMS320C2000 Linker PC v20.2.1.LTS</banner>
    <copyright>Copyright (c) 1996-2018 Texas Instruments Incorporated</copyright>
-   <link_time>0x6a392695</link_time>
+   <link_time>0x6a3a81c5</link_time>
    <link_errors>0x0</link_errors>
    <output_file>led_blink_V0.0.9.out</output_file>
    <entry_point>
       <name>_c_int00</name>
-      <address>0x33858b</address>
+      <address>0x338569</address>
    </entry_point>
    <input_file_list>
       <input_file id="fl-2">
@@ -469,19 +469,26 @@
          <size>0x1</size>
          <input_file_ref idref="fl-7"/>
       </object_component>
-      <object_component id="oc-cd">
+      <object_component id="oc-ce">
          <name>.cinit</name>
-         <load_address>0x33875e</load_address>
-         <run_address>0x33875e</run_address>
+         <load_address>0x33873c</load_address>
+         <run_address>0x33873c</run_address>
          <size>0xa</size>
          <input_file_ref idref="fl-17"/>
       </object_component>
-      <object_component id="oc-c7">
+      <object_component id="oc-c8">
          <name>.cinit</name>
-         <load_address>0x338768</load_address>
-         <run_address>0x338768</run_address>
+         <load_address>0x338746</load_address>
+         <run_address>0x338746</run_address>
          <size>0xa</size>
          <input_file_ref idref="fl-16"/>
+      </object_component>
+      <object_component id="oc-ba">
+         <name>.cinit</name>
+         <load_address>0x338750</load_address>
+         <run_address>0x338750</run_address>
+         <size>0x4</size>
+         <input_file_ref idref="fl-e"/>
       </object_component>
       <object_component id="oc-62">
          <name>.text:retain</name>
@@ -490,87 +497,80 @@
          <size>0x316</size>
          <input_file_ref idref="fl-6"/>
       </object_component>
-      <object_component id="oc-d6">
+      <object_component id="oc-d7">
          <name>.text</name>
          <load_address>0x338316</load_address>
          <run_address>0x338316</run_address>
          <size>0xf8</size>
          <input_file_ref idref="fl-c"/>
       </object_component>
-      <object_component id="oc-da">
-         <name>.text</name>
+      <object_component id="oc-bc">
+         <name>.text:retain</name>
          <load_address>0x33840e</load_address>
          <run_address>0x33840e</run_address>
+         <size>0x7a</size>
+         <input_file_ref idref="fl-e"/>
+      </object_component>
+      <object_component id="oc-da">
+         <name>.text</name>
+         <load_address>0x338488</load_address>
+         <run_address>0x338488</run_address>
          <size>0x73</size>
          <input_file_ref idref="fl-5"/>
       </object_component>
-      <object_component id="oc-d5">
+      <object_component id="oc-d6">
          <name>.text</name>
-         <load_address>0x338481</load_address>
-         <run_address>0x338481</run_address>
-         <size>0x6b</size>
+         <load_address>0x3384fb</load_address>
+         <run_address>0x3384fb</run_address>
+         <size>0x6e</size>
          <input_file_ref idref="fl-e"/>
-      </object_component>
-      <object_component id="oc-bb">
-         <name>.text:retain</name>
-         <load_address>0x3384ec</load_address>
-         <run_address>0x3384ec</run_address>
-         <size>0x54</size>
-         <input_file_ref idref="fl-e"/>
-      </object_component>
-      <object_component id="oc-d7">
-         <name>.text</name>
-         <load_address>0x338540</load_address>
-         <run_address>0x338540</run_address>
-         <size>0x4b</size>
-         <input_file_ref idref="fl-8"/>
       </object_component>
       <object_component id="oc-4c">
          <name>.text</name>
-         <load_address>0x33858b</load_address>
-         <run_address>0x33858b</run_address>
+         <load_address>0x338569</load_address>
+         <run_address>0x338569</run_address>
          <size>0x46</size>
          <input_file_ref idref="fl-15"/>
       </object_component>
       <object_component id="oc-d8">
          <name>.text</name>
-         <load_address>0x3385d1</load_address>
-         <run_address>0x3385d1</run_address>
+         <load_address>0x3385af</load_address>
+         <run_address>0x3385af</run_address>
          <size>0x28</size>
          <input_file_ref idref="fl-a"/>
       </object_component>
       <object_component id="oc-d9">
          <name>.text</name>
-         <load_address>0x3385f9</load_address>
-         <run_address>0x3385f9</run_address>
+         <load_address>0x3385d7</load_address>
+         <run_address>0x3385d7</run_address>
          <size>0x20</size>
          <input_file_ref idref="fl-b"/>
       </object_component>
-      <object_component id="oc-d1">
+      <object_component id="oc-d2">
          <name>.text</name>
-         <load_address>0x338619</load_address>
-         <run_address>0x338619</run_address>
+         <load_address>0x3385f7</load_address>
+         <run_address>0x3385f7</run_address>
          <size>0x1b</size>
          <input_file_ref idref="fl-18"/>
       </object_component>
-      <object_component id="oc-c5">
+      <object_component id="oc-c6">
          <name>.text</name>
-         <load_address>0x338634</load_address>
-         <run_address>0x338634</run_address>
+         <load_address>0x338612</load_address>
+         <run_address>0x338612</run_address>
          <size>0x19</size>
          <input_file_ref idref="fl-16"/>
       </object_component>
-      <object_component id="oc-cb">
+      <object_component id="oc-cc">
          <name>.text</name>
-         <load_address>0x33864d</load_address>
-         <run_address>0x33864d</run_address>
+         <load_address>0x33862b</load_address>
+         <run_address>0x33862b</run_address>
          <size>0x9</size>
          <input_file_ref idref="fl-17"/>
       </object_component>
       <object_component id="oc-55">
          <name>.text</name>
-         <load_address>0x338656</load_address>
-         <run_address>0x338656</run_address>
+         <load_address>0x338634</load_address>
+         <run_address>0x338634</run_address>
          <size>0x8</size>
          <input_file_ref idref="fl-4"/>
       </object_component>
@@ -602,7 +602,7 @@
          <size>0x76</size>
          <input_file_ref idref="fl-3"/>
       </object_component>
-      <object_component id="oc-c0">
+      <object_component id="oc-c1">
          <name>.stack</name>
          <uninitialized>true</uninitialized>
          <run_address>0x400</run_address>
@@ -622,35 +622,35 @@
          <size>0x18</size>
          <input_file_ref idref="fl-5"/>
       </object_component>
-      <object_component id="oc-ba">
-         <name>.ebss</name>
-         <uninitialized>true</uninitialized>
-         <run_address>0xc018</run_address>
-         <size>0x4</size>
-         <input_file_ref idref="fl-e"/>
-      </object_component>
-      <object_component id="oc-c8">
+      <object_component id="oc-bb">
          <name>.ebss</name>
          <uninitialized>true</uninitialized>
          <run_address>0xc020</run_address>
-         <size>0x4</size>
-         <input_file_ref idref="fl-16"/>
+         <size>0x2</size>
+         <input_file_ref idref="fl-e"/>
       </object_component>
-      <object_component id="oc-ce">
+      <object_component id="oc-c9">
          <name>.ebss</name>
          <uninitialized>true</uninitialized>
          <run_address>0xc01c</run_address>
+         <size>0x4</size>
+         <input_file_ref idref="fl-16"/>
+      </object_component>
+      <object_component id="oc-cf">
+         <name>.ebss</name>
+         <uninitialized>true</uninitialized>
+         <run_address>0xc018</run_address>
          <size>0x4</size>
          <input_file_ref idref="fl-17"/>
       </object_component>
       <object_component id="oc-db">
          <name>.econst:_PieVectTableInit</name>
-         <load_address>0x33865e</load_address>
-         <run_address>0x33865e</run_address>
+         <load_address>0x33863c</load_address>
+         <run_address>0x33863c</run_address>
          <size>0x100</size>
          <input_file_ref idref="fl-b"/>
       </object_component>
-      <object_component id="oc-c1">
+      <object_component id="oc-c2">
          <name>.reset</name>
          <load_address>0x3fffc0</load_address>
          <run_address>0x3fffc0</run_address>
@@ -696,76 +696,76 @@
          <name>.debug_line</name>
          <load_address>0x89a</load_address>
          <run_address>0x89a</run_address>
-         <size>0x6e</size>
+         <size>0x3a</size>
          <input_file_ref idref="fl-8"/>
       </object_component>
       <object_component id="oc-a2">
          <name>.debug_line</name>
-         <load_address>0x908</load_address>
-         <run_address>0x908</run_address>
+         <load_address>0x8d4</load_address>
+         <run_address>0x8d4</run_address>
          <size>0x3d</size>
          <input_file_ref idref="fl-9"/>
       </object_component>
       <object_component id="oc-a7">
          <name>.debug_line</name>
-         <load_address>0x945</load_address>
-         <run_address>0x945</run_address>
+         <load_address>0x911</load_address>
+         <run_address>0x911</run_address>
          <size>0x8b</size>
          <input_file_ref idref="fl-a"/>
       </object_component>
       <object_component id="oc-ac">
          <name>.debug_line</name>
-         <load_address>0x9d0</load_address>
-         <run_address>0x9d0</run_address>
+         <load_address>0x99c</load_address>
+         <run_address>0x99c</run_address>
          <size>0x6f</size>
          <input_file_ref idref="fl-b"/>
       </object_component>
       <object_component id="oc-b1">
          <name>.debug_line</name>
-         <load_address>0xa3f</load_address>
-         <run_address>0xa3f</run_address>
+         <load_address>0xa0b</load_address>
+         <run_address>0xa0b</run_address>
          <size>0x148</size>
          <input_file_ref idref="fl-c"/>
       </object_component>
       <object_component id="oc-b5">
          <name>.debug_line</name>
-         <load_address>0xb87</load_address>
-         <run_address>0xb87</run_address>
+         <load_address>0xb53</load_address>
+         <run_address>0xb53</run_address>
          <size>0x4f</size>
          <input_file_ref idref="fl-d"/>
       </object_component>
-      <object_component id="oc-bd">
+      <object_component id="oc-be">
          <name>.debug_line</name>
-         <load_address>0xbd6</load_address>
-         <run_address>0xbd6</run_address>
-         <size>0xd1</size>
+         <load_address>0xba2</load_address>
+         <run_address>0xba2</run_address>
+         <size>0xe4</size>
          <input_file_ref idref="fl-e"/>
       </object_component>
-      <object_component id="oc-c3">
+      <object_component id="oc-c4">
          <name>.debug_line</name>
-         <load_address>0xca7</load_address>
-         <run_address>0xca7</run_address>
+         <load_address>0xc86</load_address>
+         <run_address>0xc86</run_address>
          <size>0x6e</size>
          <input_file_ref idref="fl-15"/>
       </object_component>
-      <object_component id="oc-c9">
+      <object_component id="oc-ca">
          <name>.debug_line</name>
-         <load_address>0xd15</load_address>
-         <run_address>0xd15</run_address>
+         <load_address>0xcf4</load_address>
+         <run_address>0xcf4</run_address>
          <size>0x73</size>
          <input_file_ref idref="fl-16"/>
       </object_component>
-      <object_component id="oc-cf">
+      <object_component id="oc-d0">
          <name>.debug_line</name>
-         <load_address>0xd88</load_address>
-         <run_address>0xd88</run_address>
+         <load_address>0xd67</load_address>
+         <run_address>0xd67</run_address>
          <size>0x5e</size>
          <input_file_ref idref="fl-17"/>
       </object_component>
-      <object_component id="oc-d3">
+      <object_component id="oc-d4">
          <name>.debug_line</name>
-         <load_address>0xde6</load_address>
-         <run_address>0xde6</run_address>
+         <load_address>0xdc5</load_address>
+         <run_address>0xdc5</run_address>
          <size>0x59</size>
          <input_file_ref idref="fl-18"/>
       </object_component>
@@ -773,119 +773,119 @@
          <name>.debug_info</name>
          <load_address>0x0</load_address>
          <run_address>0x0</run_address>
-         <size>0x101</size>
+         <size>0xde</size>
          <input_file_ref idref="fl-2"/>
       </object_component>
       <object_component id="oc-58">
          <name>.debug_info</name>
-         <load_address>0x101</load_address>
-         <run_address>0x101</run_address>
-         <size>0x13f</size>
+         <load_address>0xde</load_address>
+         <run_address>0xde</run_address>
+         <size>0x11c</size>
          <input_file_ref idref="fl-4"/>
       </object_component>
       <object_component id="oc-5b">
          <name>.debug_info</name>
-         <load_address>0x240</load_address>
-         <run_address>0x240</run_address>
-         <size>0x98e</size>
+         <load_address>0x1fa</load_address>
+         <run_address>0x1fa</run_address>
+         <size>0x96b</size>
          <input_file_ref idref="fl-5"/>
       </object_component>
       <object_component id="oc-61">
          <name>.debug_info</name>
-         <load_address>0xbce</load_address>
-         <run_address>0xbce</run_address>
-         <size>0x243f</size>
+         <load_address>0xb65</load_address>
+         <run_address>0xb65</run_address>
+         <size>0x241c</size>
          <input_file_ref idref="fl-6"/>
       </object_component>
       <object_component id="oc-67">
          <name>.debug_info</name>
-         <load_address>0x300d</load_address>
-         <run_address>0x300d</run_address>
-         <size>0x1342d</size>
+         <load_address>0x2f81</load_address>
+         <run_address>0x2f81</run_address>
+         <size>0x1340a</size>
          <input_file_ref idref="fl-7"/>
       </object_component>
       <object_component id="oc-9b">
          <name>.debug_info</name>
-         <load_address>0x1643a</load_address>
-         <run_address>0x1643a</run_address>
-         <size>0x1d6d</size>
+         <load_address>0x1638b</load_address>
+         <run_address>0x1638b</run_address>
+         <size>0x1ce9</size>
          <input_file_ref idref="fl-8"/>
       </object_component>
       <object_component id="oc-a0">
          <name>.debug_info</name>
-         <load_address>0x181a7</load_address>
-         <run_address>0x181a7</run_address>
-         <size>0x341</size>
+         <load_address>0x18074</load_address>
+         <run_address>0x18074</run_address>
+         <size>0x31e</size>
          <input_file_ref idref="fl-9"/>
       </object_component>
       <object_component id="oc-a5">
          <name>.debug_info</name>
-         <load_address>0x184e8</load_address>
-         <run_address>0x184e8</run_address>
-         <size>0xb36</size>
+         <load_address>0x18392</load_address>
+         <run_address>0x18392</run_address>
+         <size>0xb13</size>
          <input_file_ref idref="fl-a"/>
       </object_component>
       <object_component id="oc-aa">
          <name>.debug_info</name>
-         <load_address>0x1901e</load_address>
-         <run_address>0x1901e</run_address>
-         <size>0x22b4</size>
+         <load_address>0x18ea5</load_address>
+         <run_address>0x18ea5</run_address>
+         <size>0x2291</size>
          <input_file_ref idref="fl-b"/>
       </object_component>
       <object_component id="oc-af">
          <name>.debug_info</name>
-         <load_address>0x1b2d2</load_address>
-         <run_address>0x1b2d2</run_address>
-         <size>0x2089</size>
+         <load_address>0x1b136</load_address>
+         <run_address>0x1b136</run_address>
+         <size>0x2066</size>
          <input_file_ref idref="fl-c"/>
       </object_component>
       <object_component id="oc-b6">
          <name>.debug_info</name>
-         <load_address>0x1d35b</load_address>
-         <run_address>0x1d35b</run_address>
-         <size>0x101</size>
+         <load_address>0x1d19c</load_address>
+         <run_address>0x1d19c</run_address>
+         <size>0xde</size>
          <input_file_ref idref="fl-d"/>
       </object_component>
       <object_component id="oc-b9">
          <name>.debug_info</name>
-         <load_address>0x1d45c</load_address>
-         <run_address>0x1d45c</run_address>
-         <size>0x3949</size>
+         <load_address>0x1d27a</load_address>
+         <run_address>0x1d27a</run_address>
+         <size>0x3df4</size>
          <input_file_ref idref="fl-e"/>
       </object_component>
-      <object_component id="oc-c2">
+      <object_component id="oc-c3">
          <name>.debug_info</name>
-         <load_address>0x20da5</load_address>
-         <run_address>0x20da5</run_address>
+         <load_address>0x2106e</load_address>
+         <run_address>0x2106e</run_address>
          <size>0x11a</size>
          <input_file_ref idref="fl-15"/>
       </object_component>
-      <object_component id="oc-c6">
+      <object_component id="oc-c7">
          <name>.debug_info</name>
-         <load_address>0x20ebf</load_address>
-         <run_address>0x20ebf</run_address>
+         <load_address>0x21188</load_address>
+         <run_address>0x21188</run_address>
          <size>0x6d0</size>
          <input_file_ref idref="fl-16"/>
       </object_component>
-      <object_component id="oc-cc">
+      <object_component id="oc-cd">
          <name>.debug_info</name>
-         <load_address>0x2158f</load_address>
-         <run_address>0x2158f</run_address>
+         <load_address>0x21858</load_address>
+         <run_address>0x21858</run_address>
          <size>0x596</size>
          <input_file_ref idref="fl-17"/>
       </object_component>
-      <object_component id="oc-d2">
+      <object_component id="oc-d3">
          <name>.debug_info</name>
-         <load_address>0x21b25</load_address>
-         <run_address>0x21b25</run_address>
+         <load_address>0x21dee</load_address>
+         <run_address>0x21dee</run_address>
          <size>0x54c</size>
          <input_file_ref idref="fl-18"/>
       </object_component>
       <object_component id="oc-132">
          <name>.debug_info</name>
-         <load_address>0x22071</load_address>
-         <run_address>0x22071</run_address>
-         <size>0xac</size>
+         <load_address>0x2233a</load_address>
+         <run_address>0x2233a</run_address>
+         <size>0x89</size>
       </object_component>
       <object_component id="oc-51">
          <name>.debug_abbrev</name>
@@ -964,45 +964,45 @@
          <size>0x2f</size>
          <input_file_ref idref="fl-d"/>
       </object_component>
-      <object_component id="oc-be">
+      <object_component id="oc-bf">
          <name>.debug_abbrev</name>
          <load_address>0x7ca</load_address>
          <run_address>0x7ca</run_address>
-         <size>0x169</size>
+         <size>0x14d</size>
          <input_file_ref idref="fl-e"/>
       </object_component>
-      <object_component id="oc-c4">
+      <object_component id="oc-c5">
          <name>.debug_abbrev</name>
-         <load_address>0x933</load_address>
-         <run_address>0x933</run_address>
+         <load_address>0x917</load_address>
+         <run_address>0x917</run_address>
          <size>0x46</size>
          <input_file_ref idref="fl-15"/>
       </object_component>
-      <object_component id="oc-ca">
+      <object_component id="oc-cb">
          <name>.debug_abbrev</name>
-         <load_address>0x979</load_address>
-         <run_address>0x979</run_address>
+         <load_address>0x95d</load_address>
+         <run_address>0x95d</run_address>
          <size>0x12e</size>
          <input_file_ref idref="fl-16"/>
       </object_component>
-      <object_component id="oc-d0">
+      <object_component id="oc-d1">
          <name>.debug_abbrev</name>
-         <load_address>0xaa7</load_address>
-         <run_address>0xaa7</run_address>
+         <load_address>0xa8b</load_address>
+         <run_address>0xa8b</run_address>
          <size>0x9c</size>
          <input_file_ref idref="fl-17"/>
       </object_component>
-      <object_component id="oc-d4">
+      <object_component id="oc-d5">
          <name>.debug_abbrev</name>
-         <load_address>0xb43</load_address>
-         <run_address>0xb43</run_address>
+         <load_address>0xb27</load_address>
+         <run_address>0xb27</run_address>
          <size>0x111</size>
          <input_file_ref idref="fl-18"/>
       </object_component>
       <object_component id="oc-133">
          <name>.debug_abbrev</name>
-         <load_address>0xc54</load_address>
-         <run_address>0xc54</run_address>
+         <load_address>0xc38</load_address>
+         <run_address>0xc38</run_address>
          <size>0xf</size>
       </object_component>
       <object_component id="oc-52">
@@ -1037,49 +1037,49 @@
          <name>.debug_aranges</name>
          <load_address>0x300</load_address>
          <run_address>0x300</run_address>
-         <size>0x20</size>
+         <size>0x18</size>
          <input_file_ref idref="fl-8"/>
       </object_component>
       <object_component id="oc-a4">
          <name>.debug_aranges</name>
-         <load_address>0x320</load_address>
-         <run_address>0x320</run_address>
+         <load_address>0x318</load_address>
+         <run_address>0x318</run_address>
          <size>0x18</size>
          <input_file_ref idref="fl-9"/>
       </object_component>
       <object_component id="oc-a9">
          <name>.debug_aranges</name>
-         <load_address>0x338</load_address>
-         <run_address>0x338</run_address>
+         <load_address>0x330</load_address>
+         <run_address>0x330</run_address>
          <size>0x28</size>
          <input_file_ref idref="fl-a"/>
       </object_component>
       <object_component id="oc-ae">
          <name>.debug_aranges</name>
-         <load_address>0x360</load_address>
-         <run_address>0x360</run_address>
+         <load_address>0x358</load_address>
+         <run_address>0x358</run_address>
          <size>0x20</size>
          <input_file_ref idref="fl-b"/>
       </object_component>
       <object_component id="oc-b3">
          <name>.debug_aranges</name>
-         <load_address>0x380</load_address>
-         <run_address>0x380</run_address>
+         <load_address>0x378</load_address>
+         <run_address>0x378</run_address>
          <size>0x48</size>
          <input_file_ref idref="fl-c"/>
       </object_component>
       <object_component id="oc-b8">
          <name>.debug_aranges</name>
-         <load_address>0x3c8</load_address>
-         <run_address>0x3c8</run_address>
+         <load_address>0x3c0</load_address>
+         <run_address>0x3c0</run_address>
          <size>0x20</size>
          <input_file_ref idref="fl-d"/>
       </object_component>
-      <object_component id="oc-bf">
+      <object_component id="oc-c0">
          <name>.debug_aranges</name>
-         <load_address>0x3e8</load_address>
-         <run_address>0x3e8</run_address>
-         <size>0x30</size>
+         <load_address>0x3e0</load_address>
+         <run_address>0x3e0</run_address>
+         <size>0x38</size>
          <input_file_ref idref="fl-e"/>
       </object_component>
       <object_component id="oc-5d">
@@ -1100,42 +1100,42 @@
          <name>.debug_frame</name>
          <load_address>0xa64</load_address>
          <run_address>0xa64</run_address>
-         <size>0x40</size>
+         <size>0x28</size>
          <input_file_ref idref="fl-8"/>
       </object_component>
       <object_component id="oc-a1">
          <name>.debug_frame</name>
-         <load_address>0xaa4</load_address>
-         <run_address>0xaa4</run_address>
+         <load_address>0xa8c</load_address>
+         <run_address>0xa8c</run_address>
          <size>0x28</size>
          <input_file_ref idref="fl-9"/>
       </object_component>
       <object_component id="oc-a6">
          <name>.debug_frame</name>
-         <load_address>0xacc</load_address>
-         <run_address>0xacc</run_address>
+         <load_address>0xab4</load_address>
+         <run_address>0xab4</run_address>
          <size>0x58</size>
          <input_file_ref idref="fl-a"/>
       </object_component>
       <object_component id="oc-ab">
          <name>.debug_frame</name>
-         <load_address>0xb24</load_address>
-         <run_address>0xb24</run_address>
+         <load_address>0xb0c</load_address>
+         <run_address>0xb0c</run_address>
          <size>0x44</size>
          <input_file_ref idref="fl-b"/>
       </object_component>
       <object_component id="oc-b0">
          <name>.debug_frame</name>
-         <load_address>0xb68</load_address>
-         <run_address>0xb68</run_address>
+         <load_address>0xb50</load_address>
+         <run_address>0xb50</run_address>
          <size>0xc0</size>
          <input_file_ref idref="fl-c"/>
       </object_component>
-      <object_component id="oc-bc">
+      <object_component id="oc-bd">
          <name>.debug_frame</name>
-         <load_address>0xc28</load_address>
-         <run_address>0xc28</run_address>
-         <size>0x94</size>
+         <load_address>0xc10</load_address>
+         <run_address>0xc10</run_address>
+         <size>0xb4</size>
          <input_file_ref idref="fl-e"/>
       </object_component>
    </object_component_list>
@@ -1542,12 +1542,13 @@
       </logical_group>
       <logical_group id="lg-34" display="no" color="cyan">
          <name>.cinit</name>
-         <load_address>0x33875e</load_address>
-         <run_address>0x33875e</run_address>
-         <size>0x16</size>
+         <load_address>0x33873c</load_address>
+         <run_address>0x33873c</run_address>
+         <size>0x1a</size>
          <contents>
-            <object_component_ref idref="oc-cd"/>
-            <object_component_ref idref="oc-c7"/>
+            <object_component_ref idref="oc-ce"/>
+            <object_component_ref idref="oc-c8"/>
+            <object_component_ref idref="oc-ba"/>
          </contents>
       </logical_group>
       <logical_group id="lg-35" display="no" color="cyan">
@@ -1561,20 +1562,19 @@
          <name>.text</name>
          <load_address>0x338000</load_address>
          <run_address>0x338000</run_address>
-         <size>0x65e</size>
+         <size>0x63c</size>
          <contents>
             <object_component_ref idref="oc-62"/>
-            <object_component_ref idref="oc-d6"/>
-            <object_component_ref idref="oc-da"/>
-            <object_component_ref idref="oc-d5"/>
-            <object_component_ref idref="oc-bb"/>
             <object_component_ref idref="oc-d7"/>
+            <object_component_ref idref="oc-bc"/>
+            <object_component_ref idref="oc-da"/>
+            <object_component_ref idref="oc-d6"/>
             <object_component_ref idref="oc-4c"/>
             <object_component_ref idref="oc-d8"/>
             <object_component_ref idref="oc-d9"/>
-            <object_component_ref idref="oc-d1"/>
-            <object_component_ref idref="oc-c5"/>
-            <object_component_ref idref="oc-cb"/>
+            <object_component_ref idref="oc-d2"/>
+            <object_component_ref idref="oc-c6"/>
+            <object_component_ref idref="oc-cc"/>
             <object_component_ref idref="oc-55"/>
          </contents>
       </logical_group>
@@ -1619,19 +1619,19 @@
          <run_address>0x400</run_address>
          <size>0x300</size>
          <contents>
-            <object_component_ref idref="oc-c0"/>
+            <object_component_ref idref="oc-c1"/>
             <object_component_ref idref="oc-131"/>
          </contents>
       </logical_group>
       <logical_group id="lg-3c" display="no" color="cyan">
          <name>.ebss</name>
          <run_address>0xc000</run_address>
-         <size>0x24</size>
+         <size>0x22</size>
          <contents>
             <object_component_ref idref="oc-5c"/>
-            <object_component_ref idref="oc-ba"/>
-            <object_component_ref idref="oc-c8"/>
-            <object_component_ref idref="oc-ce"/>
+            <object_component_ref idref="oc-bb"/>
+            <object_component_ref idref="oc-c9"/>
+            <object_component_ref idref="oc-cf"/>
          </contents>
       </logical_group>
       <logical_group id="lg-3d" display="no" color="cyan">
@@ -1643,8 +1643,8 @@
       </logical_group>
       <logical_group id="lg-3e" display="no" color="cyan">
          <name>.econst</name>
-         <load_address>0x33865e</load_address>
-         <run_address>0x33865e</run_address>
+         <load_address>0x33863c</load_address>
+         <run_address>0x33863c</run_address>
          <size>0x100</size>
          <contents>
             <object_component_ref idref="oc-db"/>
@@ -1719,7 +1719,7 @@
          <run_address>0x3fffc0</run_address>
          <size>0x2</size>
          <contents>
-            <object_component_ref idref="oc-c1"/>
+            <object_component_ref idref="oc-c2"/>
          </contents>
       </logical_group>
       <logical_group id="lg-49" display="no" color="cyan">
@@ -1742,7 +1742,7 @@
          <name>.debug_line</name>
          <load_address>0x0</load_address>
          <run_address>0x0</run_address>
-         <size>0xe3f</size>
+         <size>0xe1e</size>
          <contents>
             <object_component_ref idref="oc-4f"/>
             <object_component_ref idref="oc-57"/>
@@ -1754,18 +1754,18 @@
             <object_component_ref idref="oc-ac"/>
             <object_component_ref idref="oc-b1"/>
             <object_component_ref idref="oc-b5"/>
-            <object_component_ref idref="oc-bd"/>
-            <object_component_ref idref="oc-c3"/>
-            <object_component_ref idref="oc-c9"/>
-            <object_component_ref idref="oc-cf"/>
-            <object_component_ref idref="oc-d3"/>
+            <object_component_ref idref="oc-be"/>
+            <object_component_ref idref="oc-c4"/>
+            <object_component_ref idref="oc-ca"/>
+            <object_component_ref idref="oc-d0"/>
+            <object_component_ref idref="oc-d4"/>
          </contents>
       </logical_group>
       <logical_group id="lg-127" display="never" color="cyan">
          <name>.debug_info</name>
          <load_address>0x0</load_address>
          <run_address>0x0</run_address>
-         <size>0x2211d</size>
+         <size>0x223c3</size>
          <contents>
             <object_component_ref idref="oc-50"/>
             <object_component_ref idref="oc-58"/>
@@ -1779,10 +1779,10 @@
             <object_component_ref idref="oc-af"/>
             <object_component_ref idref="oc-b6"/>
             <object_component_ref idref="oc-b9"/>
-            <object_component_ref idref="oc-c2"/>
-            <object_component_ref idref="oc-c6"/>
-            <object_component_ref idref="oc-cc"/>
-            <object_component_ref idref="oc-d2"/>
+            <object_component_ref idref="oc-c3"/>
+            <object_component_ref idref="oc-c7"/>
+            <object_component_ref idref="oc-cd"/>
+            <object_component_ref idref="oc-d3"/>
             <object_component_ref idref="oc-132"/>
          </contents>
       </logical_group>
@@ -1790,7 +1790,7 @@
          <name>.debug_abbrev</name>
          <load_address>0x0</load_address>
          <run_address>0x0</run_address>
-         <size>0xc63</size>
+         <size>0xc47</size>
          <contents>
             <object_component_ref idref="oc-51"/>
             <object_component_ref idref="oc-59"/>
@@ -1803,11 +1803,11 @@
             <object_component_ref idref="oc-ad"/>
             <object_component_ref idref="oc-b2"/>
             <object_component_ref idref="oc-b7"/>
-            <object_component_ref idref="oc-be"/>
-            <object_component_ref idref="oc-c4"/>
-            <object_component_ref idref="oc-ca"/>
-            <object_component_ref idref="oc-d0"/>
-            <object_component_ref idref="oc-d4"/>
+            <object_component_ref idref="oc-bf"/>
+            <object_component_ref idref="oc-c5"/>
+            <object_component_ref idref="oc-cb"/>
+            <object_component_ref idref="oc-d1"/>
+            <object_component_ref idref="oc-d5"/>
             <object_component_ref idref="oc-133"/>
          </contents>
       </logical_group>
@@ -1827,14 +1827,14 @@
             <object_component_ref idref="oc-ae"/>
             <object_component_ref idref="oc-b3"/>
             <object_component_ref idref="oc-b8"/>
-            <object_component_ref idref="oc-bf"/>
+            <object_component_ref idref="oc-c0"/>
          </contents>
       </logical_group>
       <logical_group id="lg-12d" display="never" color="cyan">
          <name>.debug_frame</name>
          <load_address>0x0</load_address>
          <run_address>0x0</run_address>
-         <size>0xcbc</size>
+         <size>0xcc4</size>
          <contents>
             <object_component_ref idref="oc-5d"/>
             <object_component_ref idref="oc-63"/>
@@ -1843,7 +1843,7 @@
             <object_component_ref idref="oc-a6"/>
             <object_component_ref idref="oc-ab"/>
             <object_component_ref idref="oc-b0"/>
-            <object_component_ref idref="oc-bc"/>
+            <object_component_ref idref="oc-bd"/>
          </contents>
       </logical_group>
    </logical_group_list>
@@ -2014,28 +2014,28 @@
          <page_id>0x0</page_id>
          <origin>0x338000</origin>
          <length>0x7f80</length>
-         <used_space>0x774</used_space>
-         <unused_space>0x780c</unused_space>
+         <used_space>0x756</used_space>
+         <unused_space>0x782a</unused_space>
          <attributes>RWIX</attributes>
          <usage_details>
             <allocated_space>
                <start_address>0x338000</start_address>
-               <size>0x65e</size>
+               <size>0x63c</size>
                <logical_group_ref idref="lg-36"/>
             </allocated_space>
             <allocated_space>
-               <start_address>0x33865e</start_address>
+               <start_address>0x33863c</start_address>
                <size>0x100</size>
                <logical_group_ref idref="lg-3e"/>
             </allocated_space>
             <allocated_space>
-               <start_address>0x33875e</start_address>
-               <size>0x16</size>
+               <start_address>0x33873c</start_address>
+               <size>0x1a</size>
                <logical_group_ref idref="lg-34"/>
             </allocated_space>
             <available_space>
-               <start_address>0x338774</start_address>
-               <size>0x780c</size>
+               <start_address>0x338756</start_address>
+               <size>0x782a</size>
             </available_space>
          </usage_details>
       </memory_area>
@@ -3051,18 +3051,18 @@
          <page_id>0x1</page_id>
          <origin>0xc000</origin>
          <length>0x1000</length>
-         <used_space>0x24</used_space>
-         <unused_space>0xfdc</unused_space>
+         <used_space>0x22</used_space>
+         <unused_space>0xfde</unused_space>
          <attributes>RWIX</attributes>
          <usage_details>
             <allocated_space>
                <start_address>0xc000</start_address>
-               <size>0x24</size>
+               <size>0x22</size>
                <logical_group_ref idref="lg-3c"/>
             </allocated_space>
             <available_space>
-               <start_address>0xc024</start_address>
-               <size>0xfdc</size>
+               <start_address>0xc022</start_address>
+               <size>0xfde</size>
             </available_space>
          </usage_details>
       </memory_area>
@@ -3173,11 +3173,11 @@
       </symbol>
       <symbol id="sm-4">
          <name>cinit</name>
-         <value>0x33875e</value>
+         <value>0x33873c</value>
       </symbol>
       <symbol id="sm-5">
          <name>___cinit__</name>
-         <value>0x33875e</value>
+         <value>0x33873c</value>
       </symbol>
       <symbol id="sm-6">
          <name>pinit</name>
@@ -3217,11 +3217,11 @@
       </symbol>
       <symbol id="sm-f">
          <name>etext</name>
-         <value>0x33865e</value>
+         <value>0x33863c</value>
       </symbol>
       <symbol id="sm-10">
          <name>___etext__</name>
-         <value>0x33865e</value>
+         <value>0x33863c</value>
       </symbol>
       <symbol id="sm-11">
          <name>___TI_pprof_out_hndl</name>
@@ -3262,12 +3262,12 @@
       </symbol>
       <symbol id="sm-e1">
          <name>_InitCpuTimers</name>
-         <value>0x33840e</value>
+         <value>0x338488</value>
          <object_component_ref idref="oc-da"/>
       </symbol>
       <symbol id="sm-e2">
          <name>_ConfigCpuTimer</name>
-         <value>0x338447</value>
+         <value>0x3384c1</value>
          <object_component_ref idref="oc-da"/>
       </symbol>
       <symbol id="sm-13d">
@@ -3915,159 +3915,159 @@
          <value>0x7900</value>
          <object_component_ref idref="oc-87"/>
       </symbol>
-      <symbol id="sm-232">
-         <name>_InitGpio</name>
-         <value>0x338540</value>
-         <object_component_ref idref="oc-d7"/>
-      </symbol>
-      <symbol id="sm-247">
+      <symbol id="sm-244">
          <name>_InitPieCtrl</name>
-         <value>0x3385d1</value>
+         <value>0x3385af</value>
          <object_component_ref idref="oc-d8"/>
       </symbol>
-      <symbol id="sm-248">
+      <symbol id="sm-245">
          <name>_EnableInterrupts</name>
-         <value>0x3385f0</value>
+         <value>0x3385ce</value>
          <object_component_ref idref="oc-d8"/>
       </symbol>
-      <symbol id="sm-258">
+      <symbol id="sm-255">
          <name>_PieVectTableInit</name>
-         <value>0x33865e</value>
+         <value>0x33863c</value>
          <object_component_ref idref="oc-db"/>
       </symbol>
-      <symbol id="sm-259">
+      <symbol id="sm-256">
          <name>_InitPieVectTable</name>
-         <value>0x3385f9</value>
+         <value>0x3385d7</value>
          <object_component_ref idref="oc-d9"/>
       </symbol>
-      <symbol id="sm-26e">
+      <symbol id="sm-26b">
          <name>_InitPll</name>
          <value>0x338331</value>
-         <object_component_ref idref="oc-d6"/>
+         <object_component_ref idref="oc-d7"/>
       </symbol>
-      <symbol id="sm-26f">
+      <symbol id="sm-26c">
          <name>_DisableDog</name>
          <value>0x338329</value>
-         <object_component_ref idref="oc-d6"/>
+         <object_component_ref idref="oc-d7"/>
       </symbol>
-      <symbol id="sm-270">
+      <symbol id="sm-26d">
          <name>_InitPeripheralClocks</name>
          <value>0x338382</value>
-         <object_component_ref idref="oc-d6"/>
+         <object_component_ref idref="oc-d7"/>
       </symbol>
-      <symbol id="sm-271">
+      <symbol id="sm-26e">
          <name>_CsmUnlock</name>
          <value>0x3383dd</value>
-         <object_component_ref idref="oc-d6"/>
+         <object_component_ref idref="oc-d7"/>
       </symbol>
-      <symbol id="sm-272">
+      <symbol id="sm-26f">
          <name>_ServiceDog</name>
          <value>0x33831f</value>
-         <object_component_ref idref="oc-d6"/>
+         <object_component_ref idref="oc-d7"/>
       </symbol>
-      <symbol id="sm-273">
+      <symbol id="sm-270">
          <name>_InitSysCtrl</name>
          <value>0x338316</value>
-         <object_component_ref idref="oc-d6"/>
+         <object_component_ref idref="oc-d7"/>
       </symbol>
-      <symbol id="sm-27f">
+      <symbol id="sm-27c">
          <name>_DSP28x_usDelay</name>
          <value>0x8000</value>
          <object_component_ref idref="oc-b4"/>
       </symbol>
-      <symbol id="sm-296">
+      <symbol id="sm-292">
          <name>_main</name>
-         <value>0x338481</value>
-         <object_component_ref idref="oc-d5"/>
+         <value>0x3384fb</value>
+         <object_component_ref idref="oc-d6"/>
       </symbol>
-      <symbol id="sm-297">
-         <name>_tx_byte_soft</name>
-         <value>0x3384c9</value>
-         <object_component_ref idref="oc-d5"/>
-      </symbol>
-      <symbol id="sm-298">
-         <name>_parity_bit</name>
-         <value>0xc018</value>
-         <object_component_ref idref="oc-ba"/>
-      </symbol>
-      <symbol id="sm-299">
-         <name>_ptr_global</name>
-         <value>0xc01a</value>
-         <object_component_ref idref="oc-ba"/>
-      </symbol>
-      <symbol id="sm-29a">
-         <name>_timer2_isr</name>
-         <value>0x3384ec</value>
+      <symbol id="sm-293">
+         <name>_rec_parity_bit</name>
+         <value>0xc021</value>
          <object_component_ref idref="oc-bb"/>
       </symbol>
-      <symbol id="sm-2a6">
+      <symbol id="sm-294">
+         <name>_rx_byte_soft</name>
+         <value>0x33855e</value>
+         <object_component_ref idref="oc-d6"/>
+      </symbol>
+      <symbol id="sm-295">
+         <name>_xint1_isr</name>
+         <value>0x33840e</value>
+         <object_component_ref idref="oc-bc"/>
+      </symbol>
+      <symbol id="sm-296">
+         <name>_timer2_isr</name>
+         <value>0x338430</value>
+         <object_component_ref idref="oc-bc"/>
+      </symbol>
+      <symbol id="sm-297">
+         <name>_b</name>
+         <value>0xc020</value>
+         <object_component_ref idref="oc-bb"/>
+      </symbol>
+      <symbol id="sm-2a3">
          <name>__stack</name>
          <value>0x400</value>
-         <object_component_ref idref="oc-c0"/>
+         <object_component_ref idref="oc-c1"/>
       </symbol>
-      <symbol id="sm-2a7">
+      <symbol id="sm-2a4">
          <name>_c_int00</name>
-         <value>0x33858b</value>
+         <value>0x338569</value>
          <object_component_ref idref="oc-4c"/>
       </symbol>
-      <symbol id="sm-2b5">
+      <symbol id="sm-2b2">
          <name>__dtors_ptr</name>
-         <value>0xc022</value>
-         <object_component_ref idref="oc-c8"/>
+         <value>0xc01e</value>
+         <object_component_ref idref="oc-c9"/>
+      </symbol>
+      <symbol id="sm-2b3">
+         <name>C$$EXIT</name>
+         <value>0x338612</value>
+         <object_component_ref idref="oc-c6"/>
+      </symbol>
+      <symbol id="sm-2b4">
+         <name>_abort</name>
+         <value>0x338612</value>
+         <object_component_ref idref="oc-c6"/>
+      </symbol>
+      <symbol id="sm-2b5">
+         <name>_exit</name>
+         <value>0x338614</value>
+         <object_component_ref idref="oc-c6"/>
       </symbol>
       <symbol id="sm-2b6">
-         <name>C$$EXIT</name>
-         <value>0x338634</value>
-         <object_component_ref idref="oc-c5"/>
-      </symbol>
-      <symbol id="sm-2b7">
-         <name>_abort</name>
-         <value>0x338634</value>
-         <object_component_ref idref="oc-c5"/>
-      </symbol>
-      <symbol id="sm-2b8">
-         <name>_exit</name>
-         <value>0x338636</value>
-         <object_component_ref idref="oc-c5"/>
-      </symbol>
-      <symbol id="sm-2b9">
          <name>__cleanup_ptr</name>
-         <value>0xc020</value>
-         <object_component_ref idref="oc-c8"/>
+         <value>0xc01c</value>
+         <object_component_ref idref="oc-c9"/>
+      </symbol>
+      <symbol id="sm-2c4">
+         <name>__lock</name>
+         <value>0xc01a</value>
+         <object_component_ref idref="oc-cf"/>
+      </symbol>
+      <symbol id="sm-2c5">
+         <name>__register_unlock</name>
+         <value>0x33862b</value>
+         <object_component_ref idref="oc-cc"/>
+      </symbol>
+      <symbol id="sm-2c6">
+         <name>__nop</name>
+         <value>0x338633</value>
+         <object_component_ref idref="oc-cc"/>
       </symbol>
       <symbol id="sm-2c7">
-         <name>__lock</name>
-         <value>0xc01e</value>
-         <object_component_ref idref="oc-ce"/>
+         <name>__register_lock</name>
+         <value>0x33862f</value>
+         <object_component_ref idref="oc-cc"/>
       </symbol>
       <symbol id="sm-2c8">
-         <name>__register_unlock</name>
-         <value>0x33864d</value>
-         <object_component_ref idref="oc-cb"/>
-      </symbol>
-      <symbol id="sm-2c9">
-         <name>__nop</name>
-         <value>0x338655</value>
-         <object_component_ref idref="oc-cb"/>
-      </symbol>
-      <symbol id="sm-2ca">
-         <name>__register_lock</name>
-         <value>0x338651</value>
-         <object_component_ref idref="oc-cb"/>
-      </symbol>
-      <symbol id="sm-2cb">
          <name>__unlock</name>
-         <value>0xc01c</value>
-         <object_component_ref idref="oc-ce"/>
+         <value>0xc018</value>
+         <object_component_ref idref="oc-cf"/>
       </symbol>
-      <symbol id="sm-2d5">
+      <symbol id="sm-2d2">
          <name>__TI_args_main</name>
          <value>0x1</value>
       </symbol>
-      <symbol id="sm-2d6">
+      <symbol id="sm-2d3">
          <name>__args_main</name>
-         <value>0x338619</value>
-         <object_component_ref idref="oc-d1"/>
+         <value>0x3385f7</value>
+         <object_component_ref idref="oc-d2"/>
       </symbol>
    </symbol_table>
    <title>Link successful</title>

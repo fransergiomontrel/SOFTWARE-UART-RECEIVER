@@ -156,6 +156,7 @@ InitGpio(void)
     // [ CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC ]
 
     GpioCtrlRegs.GPCMUX2.all = 0x0000FFFF;     	// GPIO functionality GPIO80-GPIO87
+	
     GpioCtrlRegs.GPCMUX1.all = 0xFFFFFFFF;     	// GPIO functionality GPIO64-GPIO79
 
     GpioCtrlRegs.GPCDIR.all = 0x00FF0000;      	// GPI064-GPIO95 out direction
